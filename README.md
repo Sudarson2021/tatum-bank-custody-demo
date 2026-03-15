@@ -15,13 +15,10 @@ A lightweight terminal-based prototype demonstrating a bank-controlled crypto cu
 - `.env.example` - example environment variables
 
 ## Setup
-```bash
 python3 -m venv .venv
 source .venv/bin/activate
 pip install flask requests python-dotenv
 cp .env.example .env
-# Then fill in your real Tatum testnet values
-
 
 ## Run the one-command demo
 chmod +x demo_full_cycle.sh
