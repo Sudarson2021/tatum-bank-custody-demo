@@ -1,0 +1,20 @@
+# Secrets
+.env
+bank_wallet.json
+privkey.json
+
+# Local outputs
+*.json
+!package.json
+!composer.json
+!tsconfig.json
+ledger.db
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# OS/editor
+.DS_Store
+Thumbs.db
